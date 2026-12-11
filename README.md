@@ -22,7 +22,7 @@ Next.js 16 (App Router) · Postgres (Neon) via Drizzle ORM · Vercel Blob untuk 
 ## Deploy ke Vercel
 
 1. **Import repo**: di [vercel.com/new](https://vercel.com/new), pilih repo `Serah_Terima_FnB`, lalu klik **Deploy**. Deploy pertama akan **gagal** karena database belum ada. Itu normal.
-2. **Database**: buka project → tab **Storage** → **Create Database** → pilih **Neon (Postgres)** → hubungkan ke project ini (centang Production, Preview, Development). Vercel otomatis menambahkan `DATABASE_URL`.
+2. **Database**: buka project → tab **Storage** → **Create Database** → pilih **Neon (Postgres)** dengan region **Singapore (aws-ap-southeast-1)** → hubungkan ke project ini (centang Production, Preview, Development). Vercel otomatis menambahkan `DATABASE_URL`. Server aplikasi diatur berjalan di Singapura (`vercel.json` → `sin1`), jadi database harus di region yang sama supaya cepat.
 3. **Penyimpanan foto**: tab **Storage** → **Create** → **Blob** → pilih akses **Private** → hubungkan ke project. Vercel otomatis menambahkan `BLOB_READ_WRITE_TOKEN`.
 4. **Secret login**: **Settings → Environment Variables** → tambah `AUTH_SECRET` berisi teks acak panjang. Contoh cara membuatnya di Terminal:
    ```bash
